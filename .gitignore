@@ -1,0 +1,135 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Compiled binaries
+*.so
+*.pyd
+*.dll
+*.dylib
+
+# Distribution / packaging
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============================
+# Django
+# ============================
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+db.sqlite3-journal
+
+# Django static and media
+/static/
+media/
+staticfiles/
+node_modules/
+*.bak
+*.tmp
+
+# Django secrets and configs
+.env
+.env.local
+.env.prod
+.env.dev
+.env.stage
+*.ini
+*.cfg
+
+# ============================
+# MTProto / Telethon
+# ============================
+# Telethon session files
+*.session
+*.session-journal
+*.session-shm
+*.session-wal
+
+# Optional Telethon cache/logs
+telethon.session*
+telethon_cache/
+telethon_logs/
+*.tl
+*.tlc
+
+# ============================
+# IDE / Editor files
+# ============================
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.iml
+
+# ============================
+# System files
+# ============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================
+# Docker
+# ============================
+docker-compose.override.yml
+*.pid
+*.seed
+*.bak
+*.swp
+*.lock
+*.log
+
+# ============================
+# Testing / Coverage
+# ============================
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+htmlcov/
+.cache/
+*.cover
+*.log
+coverage.xml
+*.py,cover
+nosetests.xml
+test-results.xml
+
+
+# ============================
+# Custom folders
+# ============================
+logs/
+tmp/
+uploads/
+backups/
+sessions/
